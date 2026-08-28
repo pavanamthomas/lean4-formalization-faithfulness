@@ -74,7 +74,7 @@ lake exe cache get
 lake build
 ```
 
-Placeholder rejection: `./scripts/build_and_check.sh`. CI runs `scripts/check_no_sorry.sh` and then `leanprover/lean-action@v1` with `build: true`. `nanoda` is not enabled.
+Placeholder rejection: `./scripts/build_and_check.sh`. CI runs `scripts/check_no_sorry.sh` and then `leanprover/lean-action@v1` with `build: true` and `use-mathlib-cache: true` (same as `lake exe cache get` locally). `nanoda` is not enabled.
 
 `TrustAudit.lean` prints axioms of a few theorems (`selfDivision_repaired`, `sqrtTwo_isIrrational`, `primes_areInfinite`). That is inspection, not a machine-checked inventory of mathlib's axiom surface.
 
